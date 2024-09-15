@@ -1,0 +1,206 @@
+.whyChooseUs {
+  width: 100%;
+  max-width: 1588px;
+  padding: 0 60px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+  color: var(--color-dark);
+
+  @media screen and (max-width: 800px) {
+    padding: 0 20px;
+  }
+
+  @media screen and (max-width: 510px) {
+    gap: 40px;
+  }
+
+  .whyChooseUsTitle {
+    position: relative;
+    width: fit-content;
+
+    &::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: 5px;
+      width: 0;
+      height: 1.5px;
+      background-color: var(--color-primary);
+      transition: width 0.3s var(--transition-effect);
+    }
+
+    &.active {
+      &::after {
+        width: 100%;
+      }
+    }
+  }
+
+  .carouselBlock {
+    display: flex;
+    height: 458px;
+    border-radius: 20px;
+    color: var(--color-white);
+
+    @media screen and (max-width: 800px) {
+      height: fit-content;
+    }
+
+    .leftBlock {
+      width: 100%;
+      max-width: calc(50% + 50px);
+      margin-right: -50px;
+      background-color: var(--color-primary);
+      border-radius: 20px 0 0 20px;
+      display: flex;
+      padding: 20px 70px 20px 40px;
+      align-items: center;
+      justify-content: center;
+
+      @media screen and (max-width: 1190px) {
+        max-width: 100%;
+        margin-right: 0;
+        border-radius: 40px;
+        padding: 20px 60px;
+      }
+
+      @media screen and (max-width: 800px) {
+        padding: 20px;
+      }
+
+      .leftBlockContent {
+        width: 100%;
+        max-width: 575px;
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+
+        @media screen and (max-width: 510px) {
+          > h3 {
+            margin: 0 auto;
+            text-align: center;
+          }
+        }
+      }
+    }
+
+    .rightBlock {
+      width: 100%;
+      max-width: 50%;
+      border-radius: 20px;
+
+      @media screen and (max-width: 1190px) {
+        display: none;
+      }
+
+      .sliderImage {
+        border-radius: 20px;
+      }
+    }
+  }
+
+  .problemsBlock {
+    .problemsList {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+
+      @media screen and (max-width: 1170px) {
+        max-width: 670px;
+        margin: 0 auto;
+        gap: 10px;
+      }
+
+      @media screen and (max-width: 600px) {
+        flex-direction: column;
+      }
+
+      > div {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        justify-content: center;
+
+        li {
+          display: flex;
+          align-items: center;
+
+          @media screen and (max-width: 1170px) {
+            min-width: 183px;
+            width: 100%;
+            max-width: 330px;
+            margin: 0 auto;
+          }
+
+          @media screen and (max-width: 600px) {
+            max-width: 100%;
+          }
+
+          &::before {
+            content: '•';
+            color: var(--color-primary);
+            margin-right: 10px;
+            font-size: 30px;
+          }
+        }
+      }
+    }
+  }
+
+  .plusesBlock {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+
+    @media screen and (max-width: 1170px) {
+      flex-wrap: wrap;
+      max-width: 720px;
+      margin: 0 auto;
+      gap: 10px;
+    }
+
+    @media screen and (max-width: 834px) {
+      display: none;
+    }
+  }
+
+  .plusesSliderMobile {
+    display: none;
+
+    @media screen and (max-width: 834px) {
+      display: block;
+    }
+  }
+
+  .plusesBlockContainer {
+    width: 100%;
+    max-width: 352px;
+    border-radius: 20px;
+    min-height: 200px;
+    background: var(--color-gray-light);
+    position: relative;
+    padding: 24px;
+
+    @media screen and (max-width: 834px) {
+      max-width: 100%;
+      min-height: 150px;
+    }
+
+    > img {
+      position: absolute;
+      top: 28px;
+      right: 28px;
+    }
+
+    > h3 {
+      width: 100%;
+      max-width: 255px;
+
+      @media screen and (max-width: 834px) {
+        max-width: 90%;
+      }
+    }
+  }
+}

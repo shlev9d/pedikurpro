@@ -1,0 +1,63 @@
+.slider-container,
+.slick-list,
+.slick-track,
+.slick-slider,
+.slick-slide,
+.slick-slide > div {
+  height: 100%;
+}
+
+.slick-list, .slick-slider {
+  border-radius: inherit !important;
+}
+
+.slick-dots {
+  bottom: 20px;
+  width: calc(100% - 50px);
+  right: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.slick-dots li {
+  margin: 0 5px;
+  width: min-content;
+  height: min-content;
+}
+
+.slick-dots li button {
+  width: 10px;
+  height: 10px;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  background: transparent;
+}
+
+.slick-dots li button:before {
+  content: '';
+  width: 10px;
+  height: 10px;
+  display: block;
+  background-color: var(--color-white);
+  border-radius: 50%;
+  opacity: 0.7;
+  transition: all 0.3s ease;
+}
+
+.slick-dots li.slick-active button {
+  width: 30px;
+}
+
+.slick-dots li.slick-active button:before {
+  width: 30px;
+  border-radius: 15px;
+  opacity: 1;
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}

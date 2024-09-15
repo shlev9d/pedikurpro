@@ -1,0 +1,26 @@
+.footer {
+  margin: 0 auto;
+  max-width: 1588px;
+  padding: 10px 60px;
+  display: flex;
+  justify-content: space-between;
+  color: var(--color-dark);
+
+  @media screen and (max-width: 800px) {
+    padding: 10px 20px;
+  }
+
+  > p {
+    font-size: 14px;
+    max-width: 320px;
+    line-height: 19.6px;
+
+
+    @media screen and (max-width: 800px) {
+      max-width: 150px;
+      font-size: 10px;
+      line-height: 14.4px;
+    }
+
+  }
+}

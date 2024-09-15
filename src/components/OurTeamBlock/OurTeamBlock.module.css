@@ -1,0 +1,86 @@
+.ourTeamBlock {
+  width: 100%;
+  max-width: 1588px;
+  padding: 0 60px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+  color: var(--color-dark);
+
+  @media screen and (max-width: 800px) {
+    padding: 0 20px;
+  }
+
+  @media screen and (max-width: 510px) {
+    gap: 40px;
+  }
+
+  .ourTeamBlockTitle {
+    position: relative;
+    width: fit-content;
+    &::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: 5px;
+      width: 0;
+      height: 1.5px;
+      background-color: var(--color-primary);
+      transition: width var(--transition-effect);
+    }
+
+    &.active {
+      &::after {
+        width: 100%;
+      }
+    }
+  }
+
+  .teamBlock {
+    margin: 0 auto;
+    width: 100%;
+    max-width: 1468px;
+    display: flex;
+    row-gap: 40px;
+    column-gap: 20px;
+    flex-wrap: wrap;
+    justify-content: space-between;
+
+    @media screen and (max-width: 1587px) {
+      max-width: 972px;
+    }
+
+    @media screen and (max-width: 1092px) {
+      max-width: 680px;
+    }
+
+    @media screen and (max-width: 719px) {
+      max-width: 476px;
+    }
+
+    @media screen and (max-width: 520px) {
+      max-width: 320px;
+      text-align: center;
+    }
+  }
+
+  .button {
+    display: none;
+    
+    @media screen and (max-width: 719px) {
+      display: block;
+      margin: 0 auto;
+    }
+  }
+}
+
+.teamBlock {
+  opacity: 1;
+  transition: opacity 0.5s ease-in-out;
+}
+
+.teamBlockHidden {
+  opacity: 0;
+  transition: opacity 0.5s ease-in-out;
+}

@@ -1,0 +1,141 @@
+.titleBlock {
+  color: var(--color-white);
+  height: 810px;
+  display: flex;
+  justify-content: center;
+  position: relative;
+
+  @media screen and (max-width: 1190px) {
+    max-width: 100dvw;
+    height: fit-content;
+  }
+
+  .leftBlock {
+    width: 100%;
+    height: 100%;
+    max-width: 48%;
+    border-radius: 0px 40px 40px 0px;
+    background-color: var(--color-primary);
+
+    @media screen and (max-width: 1190px) {
+      display: none;
+    }
+  }
+
+  .rightBlock {
+    width: 100%;
+    height: 100%;
+    margin-left: -50px;
+    max-width: calc(52% + 50px);
+    z-index: -1;
+
+    @media screen and (max-width: 1190px) {
+      display: none;
+    }
+  }
+
+  .content {
+    width: 100%;
+    max-width: 1588px;
+    padding: 20px 60px;
+    position: absolute;
+    height: 100%;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+
+    @media screen and (max-width: 1190px) {
+      position: relative;
+      background-color: var(--color-primary);
+      border-radius: 40px;
+      margin: 40px 60px 0;
+    }
+
+    @media screen and (max-width: 800px) {
+      position: relative;
+      background-color: var(--color-primary);
+      border-radius: 40px;
+      margin: 40px 20px 0;
+      padding: 20px;
+      justify-content: center;
+    }
+
+    .container {
+      display: flex;
+      flex-direction: column;
+      width: 100%;
+      max-width: 478px;
+      align-items: center;
+
+      .title {
+        position: relative;
+        width: fit-content;
+        &::after {
+          content: '';
+          position: absolute;
+          left: 0;
+          bottom: 18px;
+          width: 100%;
+          height: 1.5px;
+          background-color: var(--color-white);
+        }
+
+        @media screen and (max-width: 1190px) {
+          &::after {
+            bottom: 10px;
+          }
+        }
+
+        @media screen and (max-width: 510px) {
+          &::after {
+            bottom: 5px;
+          }
+        }
+      }
+
+      .subTitle {
+        margin-top: 10px;
+        font-size: 40px;
+
+        @media screen and (max-width: 510px) {
+          font-size: 26px;
+          font-weight: 30px;
+        }
+      }
+
+      .description {
+        margin-top: 40px;
+        margin-bottom: 50px;
+
+        @media screen and (max-width: 510px) {
+          margin-top: 20px;
+          margin-bottom: 30px;
+        }
+      }
+
+      .socials {
+        margin-top: 100px;
+
+        @media screen and (max-width: 800px) {
+          margin-top: 40px;
+        }
+
+        .social {
+          width: 40px;
+          height: 40px;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          border-radius: 50%;
+
+          &:hover {
+            > img {
+              width: 100%;
+              height: 100%;
+            }
+          }
+        }
+      }
+    }
+  }
+}

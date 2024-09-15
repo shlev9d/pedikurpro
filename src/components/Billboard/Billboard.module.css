@@ -1,0 +1,41 @@
+.billboard {
+  width: 100%;
+  height: 569px;
+  background: var(--color-gradient);
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  .billboardImage {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .billboardContent{
+    padding: 20px;
+    width: 100%;
+    max-width: 779px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    > h1{
+      @media screen and (max-width: 800px) {
+        font-size: 40px;
+        line-height: 48px;
+      }
+    }
+
+    > h4{
+      max-width: 637px;
+      margin: 20px 0 60px;
+    }
+  }
+}

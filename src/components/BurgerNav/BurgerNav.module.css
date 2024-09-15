@@ -1,0 +1,79 @@
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100dvw;
+  height: 100dvh;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 999;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity var(--transition-effect),
+    visibility var(--transition-effect);
+
+  &.open {
+    opacity: 1;
+    visibility: visible;
+  }
+}
+
+.burgerNav {
+  position: fixed;
+  top: 0;
+  right: -100%;
+  width: 100%;
+  max-width: 50%;
+  height: 100dvh;
+  background-color: var(--color-white);
+  z-index: 1000;
+  transition: right var(--transition-effect);
+
+  &.open {
+    right: 0;
+  }
+}
+
+.burgerContent {
+  padding: 12.5px 60px 20px;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  gap: 60px;
+
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 60px;
+
+    .logo {
+      width: min-content;
+    }
+
+    .close {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+
+      > img {
+        width: 30px;
+        height: 30px;
+      }
+    }
+  }
+
+  .menu, .contacts {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .phone{
+    margin: 0 auto;
+  }
+}
+
